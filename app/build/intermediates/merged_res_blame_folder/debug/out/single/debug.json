@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_activity_add_task.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_add_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\drawable_ic_acadpulse_logo.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\drawable\\ic_acadpulse_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\drawable_bg_risk_high.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\drawable\\bg_risk_high.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.acadpulse.app-merged_res-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.acadpulse.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\drawable_bg_risk_medium.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\drawable\\bg_risk_medium.xml"
+    },
+    {
+        "merged": "com.acadpulse.app-merged_res-38:/layout_activity_login.xml.flat",
+        "source": "com.acadpulse.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\menu_dashboard_menu.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\menu\\dashboard_menu.xml"
+    },
+    {
+        "merged": "com.acadpulse.app-merged_res-38:/layout_activity_dashboard.xml.flat",
+        "source": "com.acadpulse.app-main-40:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\drawable_logo.jpg.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\drawable\\logo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_item_day_load.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\item_day_load.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_activity_stress_forecast.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_stress_forecast.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_activity_weekly_summary.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_weekly_summary.xml"
+    },
+    {
+        "merged": "com.acadpulse.app-merged_res-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.acadpulse.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\drawable_bg_risk_low.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\drawable\\bg_risk_low.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-merged_res-38:\\layout_item_task.xml.flat",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\item_task.xml"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\item_day_load.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\item_day_load.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\activity_stress_forecast.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_stress_forecast.xml"
+    },
+    {
+        "merged": "com.acadpulse.app-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "com.acadpulse.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\activity_dashboard.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\item_task.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\activity_weekly_summary.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_weekly_summary.xml"
+    },
+    {
+        "merged": "com.acadpulse.app-mergeDebugResources-37:/layout/activity_dashboard.xml",
+        "source": "com.acadpulse.app-main-40:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-mergeDebugResources-37:\\layout\\activity_add_task.xml",
+        "source": "C:\\Users\\manda\\.gradle\\daemon\\8.5\\com.acadpulse.app-main-40:\\layout\\activity_add_task.xml"
+    }
+]
